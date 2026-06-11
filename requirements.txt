@@ -1,0 +1,15 @@
+pip
+umap-learn
+numpy
+scipy
+matplotlib
+pandas
+ipywidgets
+scikit-image
+matplotlib
+opencv-python
+PyWavelets
+scikit-learn
+seaborn
+unpickle
+opencv-python
